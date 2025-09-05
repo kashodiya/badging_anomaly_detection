@@ -1,0 +1,24 @@
+
+# Core data processing and analysis
+pandas>=1.3.0
+numpy>=1.20.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Machine learning
+scikit-learn>=1.0.0
+joblib>=1.0.0
+
+# Web framework and API
+flask>=2.0.0
+werkzeug>=2.0.0
+
+# Date and time handling
+python-dateutil>=2.8.0
+
+# Testing
+pytest>=6.0.0
+
+# Development tools
+black>=21.5b2
+flake8>=3.9.0
