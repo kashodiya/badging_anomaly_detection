@@ -1,5 +1,3 @@
-
-
 # Badge Anomaly Detection System
 
 A comprehensive system for detecting anomalies in employee electronic badging data using machine learning and rule-based approaches.
@@ -43,8 +41,8 @@ The system consists of the following components:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/badge-anomaly-detection.git
-cd badge-anomaly-detection
+git clone https://github.com/kashodiya/badging_anomaly_detection.git
+cd badging_anomaly_detection
 ```
 
 2. Install dependencies:
@@ -163,4 +161,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 - This system was developed as a demonstration of anomaly detection techniques for employee badge data
 - The data used is synthetic and generated for demonstration purposes only
-
